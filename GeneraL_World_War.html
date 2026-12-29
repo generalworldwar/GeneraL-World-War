@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d2b">
+<title>GeneraL World War | بازار سیاه</title>
+<style>
+:root{--bg:#0e0919;--panel:#1a1230;--panel2:#21163b;--purple:#9b6cff;--purple2:#c3a6ff;--text:#f6f1ff;--muted:#b7aaca;--line:#3a2a59;--pink:#edb5ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#42236c 0,transparent 36%),radial-gradient(ellipse at 0% 50%,#24113c 0,transparent 32%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+a{color:var(--purple2);text-decoration:none}a:hover{color:#fff}.wrap{width:min(1120px,92%);margin:auto}
+header{padding:26px 0 16px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:54px;height:54px;border-radius:17px;background:linear-gradient(145deg,#c59cff,#6b35c9);display:grid;place-items:center;color:#170b2a;font-weight:900;font-size:23px;box-shadow:0 8px 30px #8d55d955}
+.brand h1{font-size:clamp(20px,4vw,29px);margin:0;letter-spacing:.3px}.brand p{margin:0;color:var(--muted);font-size:12px}
+nav{display:flex;gap:8px;flex-wrap:wrap}nav a{padding:8px 13px;border:1px solid var(--line);border-radius:12px;background:#1a1230aa;font-size:13px}
+.hero{margin:22px 0 28px;padding:35px 28px;border:1px solid #65449a;border-radius:24px;background:linear-gradient(115deg,#291747e8,#171027f2 65%);position:relative;overflow:hidden}
+.hero:after{content:"GW";position:absolute;left:25px;top:-40px;font-size:150px;font-weight:900;color:#ffffff08;direction:ltr}
+.eyebrow{color:var(--pink);font-size:12px;letter-spacing:1px}.hero h2{font-size:clamp(27px,5vw,43px);margin:4px 0 8px}.hero p{color:var(--muted);margin:0;max-width:660px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-block;padding:10px 17px;border-radius:12px;background:linear-gradient(135deg,#b58aff,#7844d0);color:#160d25;font-weight:bold}.btn.secondary{background:transparent;color:var(--purple2);border:1px solid var(--line)}
+.section{margin:34px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:16px}.section h2{margin:0;font-size:23px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.notice{padding:17px 19px;border:1px solid #72508f;background:#251735;border-radius:17px;margin-bottom:18px}.notice strong{color:#e7c7ff}.notice ul{margin:8px 0 0;padding-right:20px;color:#e5d9f3}.notice li{margin:2px 0}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.tools input,.tools select{background:#171027;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:11px 13px;font:inherit;outline:none}.tools input{flex:1;min-width:190px}.tools select{min-width:140px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.item{background:linear-gradient(145deg,#211738,#171025);border:1px solid var(--line);border-radius:18px;padding:18px;transition:.2s}.item:hover{transform:translateY(-3px);border-color:#8962c1;box-shadow:0 12px 35px #0005}.item-top{display:flex;justify-content:space-between;align-items:start;gap:10px}.item h3{margin:0;font-size:18px}.tag{font-size:11px;color:#e4d1ff;border:1px solid #65478b;border-radius:30px;padding:2px 9px;white-space:nowrap}.item .subtitle{color:var(--purple2);font-size:12px;margin:2px 0 9px}.item p{color:#d5c9e5;font-size:13px;margin:7px 0}.item ul{padding-right:18px;margin:8px 0;color:#d5c9e5;font-size:12px}.item li{margin:3px 0}.price{border-top:1px solid var(--line);margin-top:13px;padding-top:12px;display:flex;justify-content:space-between;gap:10px;align-items:center;color:#fff;font-size:13px}.price b{color:#d7baff;font-size:15px}.members{color:var(--muted);font-size:11px}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.info-card{padding:19px;border:1px solid var(--line);background:#1a1230;border-radius:16px}.info-card .symbol{font-size:22px}.info-card h3{font-size:15px;margin:4px 0}.info-card p{font-size:12px;color:var(--muted);margin:0}
+.checks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.check{padding:12px 14px;background:#1a1230;border:1px solid var(--line);border-radius:12px;font-size:13px}.check span{color:#b5f2d0;margin-left:7px}
+.contact{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}.contact-box{background:linear-gradient(145deg,#24183d,#171027);border:1px solid var(--line);border-radius:18px;padding:20px}.contact-box h3{margin:0 0 10px}.contact-row{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:9px 0;font-size:13px}.contact-row:last-child{border:0}.copy{border:1px solid #65478b;background:#2a1b45;color:var(--purple2);padding:5px 10px;border-radius:8px;font:inherit;cursor:pointer}
+footer{text-align:center;color:#9e90b4;font-size:12px;padding:30px 0 40px}.motto{color:#d4b8ff;font-size:14px;margin-top:8px}
+.smallnote{font-size:11px;color:#9f91b2;margin-top:10px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.info-grid{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.hero{padding:25px 20px}.section-head{display:block}.section-head p{margin-top:5px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <div class="top">
+  <div class="brand"><div class="logo">GW</div><div><h1>GeneraL World War</h1><p>جهان استراتژی، تصمیم و ژنرالیسم</p></div></div>
+  <nav><a href="#market">بازار سیاه</a><a href="#about">درباره گیم</a><a href="#contact">ارتباط</a></nav>
+ </div>
+</header>
+<main class="wrap">
+ <section class="hero">
+  <div class="eyebrow">GENERALISM TEXT STRATEGY GAME</div>
+  <h2>GeneraL World War</h2>
+  <p>به میدان بازی استراتژیک ژنرال خوش آمدید؛ جایی برای برنامه‌ریزی، مدیریت منابع و ساختن روایت‌های بزرگ در یک جهان متنی.</p>
+  <div class="hero-actions"><a class="btn" href="#market">مشاهده بازار سیاه</a><a class="btn secondary" href="#about">آشنایی با بازی</a></div>
+ </section>
+ <section class="section" id="market">
+  <div class="section-head"><div><h2>🪖 بازار سیاه جنگ جهانی ژنرال</h2><p>Black Shop · فهرست آیتم‌های دنیای بازی</p></div></div>
+  <div class="notice"><strong>‼️ نکات مهم</strong><ul><li>هرگونه اسکی و ایده‌برداری ممنوع و حرام می‌باشد. ❌</li><li>تمامی آیتم‌های این کانال پولی می‌باشد. ❌</li><li>مبلغ پرداختی قابل بازگشت یا تعویض نیست. ❌</li></ul><div class="smallnote">این صفحه صرفاً کاتالوگ آیتم‌های تخیلی بازی است و هیچ پرداخت یا سفارش واقعی در آن انجام نمی‌شود.</div></div>
+  <div class="tools"><input id="search" type="search" placeholder="جست‌وجوی آیتم..." aria-label="جست‌وجوی آیتم"><select id="category" aria-label="دسته‌بندی"><option value="all">همه آیتم‌ها</option><option value="defense">پدافند</option><option value="air">هوایی</option><option value="security">امنیتی</option><option value="strategic">استراتژیک</option></select></div>
+  <div class="grid" id="items">
+   <article class="item" data-category="defense"><div class="item-top"><h3>⚠️ وایت ویژن (White Vision)</h3><span class="tag">پدافند ویژه</span></div><div class="subtitle">پدافند کوانتومی نور-ماده | اپراتور: تیم ۲ نفره</div><p>سامانه‌ای تخیلی با میدان دفاعی نور-ماده که در جهان بازی برای ایجاد سپر موقت و پراکنده‌سازی انرژی پرتابه‌ها تعریف شده است.</p><ul><li>شعاع مؤثر: ۵۰ متر (تا ۸۰ متر با کاهش مدت)</li><li>زمان استقرار: ۰.۰۴ ثانیه | پایداری: ۴.۵ ثانیه</li><li>شارژ مجدد: ۱۸ ثانیه</li><li>پس از دو استقرار متوالی: ۹۰ ثانیه خنک‌سازی</li><li>نیازمندی بازی: سلول همجوشی سرد کلاس ۳ یا برق پایگاه</li><li>کاربرد ویژه: حالت «پارازیت» برای اختلال نمایشی حسگرهای واحدهای رباتیک</li></ul><div class="price"><b>۲۰ هزار تومان / هر عدد</b><span class="members">💸 ۲۰۰ عضو</span></div></article>
+   <article class="item" data-category="air"><div class="item-top"><h3>⚠️ مونشن تی۸ (Munchen T8)</h3><span class="tag">جنگنده</span></div><div class="subtitle">جنگنده برتری هوایی / رهگیر سنگین</div><p>جنگنده تخیلی با خلبان و هوش مصنوعی کمکی، طراحی‌شده برای مأموریت‌های برتری هوایی در سناریوهای بازی.</p><ul><li>بیشینه سرعت: ماخ ۳.۸ | سقف پرواز: ۲۸,۰۰۰ متر</li><li>برد رزمی: ۲,۱۰۰ کیلومتر</li><li>دو موتور توربوفن چرخه تطبیقی</li><li>رادار AESA سه‌باند و سامانه IRST</li><li>جایگاه تسلیحات داخلی و خارجی در مدل بازی</li><li>کپسول بقا و صندلی پرتاب برای خلبان</li></ul><div class="price"><b>۴۰ تومان / هر ۵ عدد</b><span class="members">💸 ۲۵۰ عضو</span></div></article>
+   <article class="item" data-category="security"><div class="item-top"><h3>⚠️ گروه امنیتی ان‌ای فورس (NA Force)</h3><span class="tag">یگان امنیتی</span></div><div class="subtitle">گروه محافظت از شخصیت‌ها و مکان‌های دولتی</div><p>یک گروه امنیتی ماهر و باسابقه برای محافظت از سیاستمداران مهم و مکان‌های دولتی در سناریوهای بازی.</p><ul><li>یگان ۱۲ نفره با خودروهای زرهی</li><li>تجهیزات حفاظتی و جلیقه‌های محافظ</li><li>ابزارهای ارتباطی و روشنایی</li><li>تجهیزات دفاعی و کنترل جمعیت در چارچوب بازی</li><li>تجهیزات شناسایی و هماهنگی تیمی</li></ul><div class="price"><b>۱۰ تومان / هر یگان ۱۲ نفره</b><span class="members">💸 ۱۰۰ عضو</span></div></article>
+   <article class="item" data-category="air"><div class="item-top"><h3>⚠️ بمب‌افکن بی۲۶ (B26)</h3><span class="tag">بمب‌افکن</span></div><div class="subtitle">بمب‌افکن استراتژیک رادارگریز | خدمه: ۲ نفر</div><p>هواگردی تخیلی و دوربرد برای سناریوهای استراتژیک بازی، با سامانه‌های حسگر و بقاپذیری پیشرفته.</p><ul><li>سرعت: ماخ ۲.۲ | برد: ۹,۵۰۰ کیلومتر</li><li>سقف پرواز: ۲۲,۰۰۰ متر | چهار موتور پنهانکار</li><li>رادار AESA و جنگ الکترونیک یکپارچه</li><li>محفظه داخلی تجهیزات مأموریتی با ظرفیت ۱۸ تن در بازی</li><li>سامانه‌های فریب و کپسول نجات خدمه</li></ul><div class="price"><b>۳۰ تومان / هر ۵ عدد</b><span class="members">💸 ۲۰۰ عضو</span></div></article>
+   <article class="item" data-category="defense"><div class="item-top"><h3>⚠️ پدافند اتمی</h3><span class="tag">دفاع استراتژیک</span></div><div class="subtitle">سامانه رهگیری تهدیدهای هسته‌ای در بازی</div><p>سامانه‌ای سنگین و دشوار برای جابه‌جایی که در قوانین بازی برای رهگیری تعداد محدودی از تهدیدهای اتمی تعریف شده است.</p><ul><li>سرعت و دقت بالا در چارچوب مکانیک بازی</li><li>دارای سامانه رباتیک آماده‌سازی</li><li>برای پوشش تهدیدهای متعدد به چندین واحد نیاز است</li></ul><div class="price"><b>۲۰ تومان / هر ۱۰ عدد</b><span class="members">💸 ۲۰۰ عضو</span></div></article>
+   <article class="item" data-category="strategic"><div class="item-top"><h3>⚠️ بمب اتم</h3><span class="tag">آیتم استراتژیک</span></div><div class="subtitle">دارایی پرریسک در سناریوهای تخیلی</div><p>یک آیتم داستانی با پیامدهای بسیار سنگین در جهان بازی. استفاده از آن با محدودیت‌های جدی و پیامدهای سیاسی و اقتصادی در قوانین گیم همراه است.</p><ul><li>در قوانین بازی، تنها سامانه پدافند اتمی امکان رهگیری آن را دارد.</li><li>در سناریوهای بازی، شناسایی آن به سامانه ویژه وابسته است.</li><li>استفاده مکرر موجب جریمه یا تحریم درون‌بازی می‌شود.</li></ul><div class="price"><b>۱۰۰ تومان / هر عدد</b><span class="members">💸 ۲۰۰ عضو</span></div></article>
+  </div>
+  <p id="empty" class="smallnote" hidden>موردی با این عبارت پیدا نشد.</p>
+ </section>
+ <section class="section" id="about">
+  <div class="section-head"><div><h2>🌐 درباره گیم | Game Info</h2><p>ویژگی‌های جهان بازی GeneraL World War</p></div></div>
+  <div class="checks">
+   <div class="check"><span>✔</span>تجهیزات واقعی</div><div class="check"><span>✔</span>بازار سیاه</div>
+   <div class="check"><span>✔</span>سیستم‌های طبیعی</div><div class="check"><span>✔</span>قوانین عادلانه و منشور بازیکن</div>
+   <div class="check"><span>✔</span>شرایط لجستیکی</div><div class="check"><span>✔</span>مالک و ادمینان وظیفه‌شناس</div>
+   <div class="check"><span>✔</span>بازیکنان ماهر</div><div class="check"><span>✔</span>حس‌وحال یک بازی استراتژیک واقعی</div>
+  </div>
+  <div class="info-grid" style="margin-top:14px"><div class="info-card"><div class="symbol">♟️</div><h3>استراتژی</h3><p>تصمیم‌گیری و مدیریت منابع در فضای بازی متنی.</p></div><div class="info-card"><div class="symbol">🗺️</div><h3>جهان پویا</h3><p>سناریوها و تعاملات بازیکنان، بخشی از روایت جهان بازی هستند.</p></div><div class="info-card"><div class="symbol">⚖️</div><h3>قوانین بازی</h3><p>چارچوب مشترک برای رقابت منصفانه و تجربه بهتر بازیکنان.</p></div></div>
+  <p class="motto">ساخته‌شده توسط مجموعه گیم متنی ژنرالیسم | Generalism</p>
+ </section>
+ <section class="section" id="contact">
+  <div class="section-head"><div><h2>💜 راه ارتباط و لینک در روبیکا | Rubika ID</h2><p>راه‌های دسترسی به مجموعه</p></div></div>
+  <div class="contact">
+   <div class="contact-box"><h3>کانال‌ها</h3><div class="contact-row"><span>کانال جنگ جهانی ژنرال</span><a href="https://rubika.ir/GeneraL_World_War" target="_blank" rel="noopener">@GeneraL_World_War ↗</a></div><div class="contact-row"><span>کانال مجموعه ژنرالیسم</span><a href="https://rubika.ir/Generalism" target="_blank" rel="noopener">@Generalism ↗</a></div></div>
+   <div class="contact-box"><h3>مالک</h3><div class="contact-row"><span>شناسه مالک</span><a href="https://rubika.ir/assa_rest" target="_blank" rel="noopener">@assa_rest ↗</a></div><p class="smallnote">برای جزئیات و اطلاعیه‌های بازی، به کانال‌های رسمی مجموعه مراجعه کنید.</p></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap">© GeneraL World War · Generalism <div class="motto">بدخواهان و هیتران دور از چشم ما قرار گیرند 💜</div></footer>
+<script>
+const search=document.getElementById('search'), category=document.getElementById('category'), cards=[...document.querySelectorAll('.item')], empty=document.getElementById('empty');
+function filter(){const q=search.value.trim().toLocaleLowerCase();let count=0;cards.forEach(c=>{const okText=c.innerText.toLocaleLowerCase().includes(q),okCat=category.value==='all'||c.dataset.category===category.value;c.hidden=!(okText&&okCat);if(!c.hidden)count++});empty.hidden=count!==0}
+search.addEventListener('input',filter);category.addEventListener('change',filter);
+</script>
+</body></html>
